@@ -9,6 +9,8 @@
 
 # production
 /build
+/.next
+/out
 
 # debug
 npm-debug.log*
